@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Web Bate Papo Entre Amigos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .player-card {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            text-align: center;
+            width: 320px;
+        }
+        h2 {
+            margin-bottom: 5px;
+            font-size: 20px;
+            color: #4CAF50;
+        }
+        p {
+            color: #b0b0b0;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        audio {
+            width: 100%;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player-card">
+        <h2>Bate Papo Entre Amigos</h2>
+        <p>Ao vivo para você!</p>
+        
+        <!-- Player de Áudio configurado com o link de streaming do Listen2MyRadio -->
+        <audio controls preload="none">
+            <source src="https://uk15freenew.listen2myradio.com/live.mp3?type=live&nocache=1" type="audio/mpeg">
+            Seu navegador não suporta o elemento de áudio.
+        </audio>
+    </div>
+
+</body>
+</html>
